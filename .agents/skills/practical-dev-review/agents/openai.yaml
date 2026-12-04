@@ -1,0 +1,7 @@
+interface:
+  display_name: "Практичная разработка и ревью"
+  short_description: "Интервью, согласование задачи и проверка результата"
+  default_prompt: "Используй $practical-dev-review: помоги сформулировать эту задачу и предложи способы проверки. До согласования ничего не меняй."
+
+policy:
+  allow_implicit_invocation: false
